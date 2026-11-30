@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Roulette — Useless Web Prompt Game",
+  "description": "A playful random prompt-writing game inspired by The Useless Web, featuring tactile prompt challenges and interactive prompt components.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

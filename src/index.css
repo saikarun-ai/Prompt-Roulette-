@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #f6f5f0;
+    color: #18181b;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile Useless-Web inspired 3D push button */
+.useless-push-btn {
+  background-color: #e11d48;
+  color: #ffffff;
+  border: 2px solid #9f1239;
+  box-shadow: 0 8px 0 #9f1239, 0 14px 24px -6px rgba(159, 18, 57, 0.28);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 150ms ease;
+}
+
+.useless-push-btn:hover:not(:disabled) {
+  background-color: #f43f5e;
+  transform: translateY(-1px);
+  box-shadow: 0 9px 0 #9f1239, 0 16px 28px -6px rgba(159, 18, 57, 0.34);
+}
+
+.useless-push-btn:active:not(:disabled),
+.useless-push-btn.is-pressed:not(:disabled) {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #9f1239, 0 4px 10px -2px rgba(159, 18, 57, 0.22);
+}
+
+.useless-push-btn-sm {
+  background-color: #e11d48;
+  color: #ffffff;
+  border: 2px solid #9f1239;
+  box-shadow: 0 4px 0 #9f1239;
+  transition: transform 110ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 110ms cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 150ms ease;
+}
+
+.useless-push-btn-sm:hover:not(:disabled) {
+  background-color: #f43f5e;
+}
+
+.useless-push-btn-sm:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 #9f1239;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .useless-push-btn,
+  .useless-push-btn-sm {
+    transition: background-color 150ms ease;
+  }
+  .useless-push-btn:hover:not(:disabled),
+  .useless-push-btn:active:not(:disabled),
+  .useless-push-btn-sm:active:not(:disabled) {
+    transform: none;
+  }
+}
